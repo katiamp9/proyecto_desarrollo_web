@@ -1,0 +1,8 @@
+build/
+dist/
+target/
+sesiones/
+nbproject/private/
+*.war
+*.class
+.DS_Store

@@ -32,7 +32,7 @@ public class LoginJB implements Serializable {
             if(oUsu.buscarCvePwd()) {
                 oIdentificado = new Identificado();
                 oIdentificado.setUsuario(oUsu);
-                HttpSession session = (HttpSession)facesContext.getExternalContext().getSession(false);
+                HttpSession session = (HttpSession)facesContext.getExternalContext().getSession(true);
                 session.setAttribute("oIdentificado", oIdentificado);
             } else {
                 oUsu = new Usuario();
@@ -41,7 +41,7 @@ public class LoginJB implements Serializable {
                 if (oUsu.buscarCvePwd()){
                     oIdentificado = new Identificado();
                     oIdentificado.setUsuario(oUsu);
-                    HttpSession session = (HttpSession)facesContext.getExternalContext().getSession(false);
+                    HttpSession session = (HttpSession)facesContext.getExternalContext().getSession(true);
                     session.setAttribute("oIdentificado", oIdentificado);
                 } else {
                     sRet = "failure";
@@ -57,7 +57,7 @@ public class LoginJB implements Serializable {
         FacesContext facesContext = FacesContext.getCurrentInstance();
         HttpSession session =
         (HttpSession)facesContext.getExternalContext().
-        getSession(false);
+        getSession(true);
         if (session != null){
             session.invalidate();
         }

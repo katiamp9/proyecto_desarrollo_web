@@ -23,7 +23,7 @@ public class ExportarCatalogoServlet extends HttpServlet {
         response.setHeader("Content-Disposition", "attachment; filename=\"catalogo_softwlearn.csv\"");
 
         try (PrintWriter out = response.getWriter()) {
-            // BOM UTF-8 para que Excel/LibreOffice muestren bien acentos y la letra ñ
+            
             out.write('\uFEFF');
 
             // Encabezados del CSV

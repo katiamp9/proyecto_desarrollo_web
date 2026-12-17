@@ -20,7 +20,7 @@
     </properties>
 
     <dependencies>
-        <!-- API de Jakarta EE (Faces, CDI, Servlet, EL, etc.) - provista por GlassFish -->
+
         <dependency>
             <groupId>jakarta.platform</groupId>
             <artifactId>jakarta.jakartaee-web-api</artifactId>
@@ -28,11 +28,16 @@
             <scope>provided</scope>
         </dependency>
 
-        <!-- Driver actualizado de PostgreSQL (incluido en el WAR) -->
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
             <version>${postgresql.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.10.2</version>
+            <scope>test</scope>
         </dependency>
     </dependencies>
 
